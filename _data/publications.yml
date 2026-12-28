@@ -1,0 +1,123 @@
+# Publications and current research.
+#
+# Each entry accepts the following fields:
+#   authors, year, title, venue, details   (text shown in the reference)
+#   area:   finance | other                (finance research, or research beyond finance)
+#   status: published | working            (which list the entry goes to)
+#   doi:    a DOI (without https://doi.org/)
+#   url:    any other link to the paper (HAL, SSRN, ...); label with url_label
+#   pdf:    path to a PDF in this repository, e.g. /files/papers/forking-effect.pdf
+#   code:   link to the replication code (e.g. a GitHub repository)
+#   data:   link to the data (e.g. Zenodo, OSF, or /files/papers/data.zip)
+#   slides: link to presentation slides
+#
+# To add replication material, fill in "code" and/or "data" for the paper.
+# Buttons appear automatically.
+
+- authors: "F. Soiman, M. Mourey, S. Jimenez & J.-G. Dumas"
+  year: 2023
+  title: "The forking effect"
+  venue: "Quarterly Journal of Economics and Finance"
+  details: "105: 102090"
+  area: finance
+  status: published
+  doi: "10.1016/j.qref.2025.102090"
+  # code: "https://github.com/MatMou/forking-effect"
+  # data: ""
+
+- authors: "M. Mourey, M. Shahrour & F. Soiman"
+  year: 2025
+  title: "Cross Weekend Effect: Predicting Monday stock returns with weekend cryptocurrency returns"
+  venue: "Finance Research Letters"
+  details: "85(E): 108661"
+  area: finance
+  status: published
+  doi: "10.1016/j.frl.2025.108661"
+
+- authors: "M. Shahrour, R. Lemand & M. Mourey"
+  year: 2025
+  title: "Cross-market volatility dynamics in crypto and traditional financial instruments: quantifying the spillover effect"
+  venue: "Journal of Risk Finance"
+  details: "26(1): 1-21"
+  area: finance
+  status: published
+  doi: "10.1108/JRF-07-2024-0185"
+
+- authors: "P. Madiès, M. Mourey & O. Taramasco"
+  year: 2024
+  title: "Size does matter, as well as sector activities: Systemic Risk Sensitivities of financial firms in the U.S. and European Stock Markets"
+  venue: "Finance"
+  details: "45(3): 114-159"
+  area: finance
+  status: published
+  doi: "10.3917/fina.pr.027"
+
+- authors: "P. Madiès, M. Mourey & O. Taramasco"
+  year: 2023
+  title: "L'interconnexion du système financier européen. Le pire est-il derrière nous?"
+  venue: "Revue d'Economie Financière"
+  details: "150: 289-306"
+  area: finance
+  status: published
+  doi: "10.3917/ecofi.150.0289"
+
+- authors: "H. Burger, B. Hemskerk, M. Mourey & J. Vos"
+  year: 2026
+  title: "Hyperparameter and Feature-Choice Sensitivities: An application to predicting passenger load in airports"
+  venue: "ICBE Conference"
+  area: other
+  status: working
+
+- authors: "H. Al-Ers, A. Malinowska, M. Mourey & J. Waaijer"
+  year: 2024
+  title: "From chalkboards to chatbots: SELAR assists teachers in embracing AI in the curriculum"
+  venue: "Working Paper"
+  area: other
+  status: working
+  doi: "10.48550/arXiv.2411.00783"
+
+- authors: "H. Al-Ers, A. Malinowska, M. Mourey & L. Stergioulas"
+  year: 2024
+  title: "Taming AI for education. Methods to integrate AI in the educational process"
+  venue: "Submitted to Journal of Business Analytics"
+  area: other
+  status: working
+
+- authors: "M. Mourey"
+  year: 2021
+  title: "On the correlation of Systemic Dimensions"
+  venue: "Working Paper"
+  area: finance
+  status: working
+  url: "https://hal.science/hal-04806933v1"
+  url_label: "HAL"
+
+- authors: "M. Mourey"
+  year: 2021
+  title: "The Systemic Events Hypothesis"
+  venue: "Working Paper"
+  area: finance
+  status: working
+  url: "https://hal.science/hal-04806957v1"
+  url_label: "HAL"
+
+- authors: "F. Soiman & M. Mourey"
+  year: 2022
+  title: "On Pricing DeFi tokens"
+  venue: "Working Paper"
+  area: finance
+  status: working
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4762616"
+  url_label: "SSRN"
+
+- authors: "M. Mourey, C. Jeanneaux & P. Golitsis"
+  title: "Within-Category Co-Herding and Cross-Category Contagion: Directional Herding Spillover Across Cryptocurrency Asset Categories"
+  venue: "Submitted to Quarterly Review of Economics and Finance"
+  area: finance
+  status: working
+
+- authors: "M. Mourey, M. H. Shahrour & P. Golitsis"
+  title: "Introducing State Contagion: Evidence from a Coupled Hidden Markov Model applied to the Cryptocurrency and Equity Markets"
+  venue: "Working Paper"
+  area: finance
+  status: working

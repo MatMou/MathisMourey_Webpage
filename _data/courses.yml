@@ -1,0 +1,23 @@
+# Courses available on request, based on areas of expertise.
+# The Courses page lists every entry below. While the list is empty, the page
+# shows a short note instead.
+#
+# Fields:
+#   title:       course title
+#   status:      e.g. "Available", "In progress", "Upcoming"
+#   audience:    e.g. "MSc Finance, PhD"
+#   format:      e.g. "12 sessions of 3 hours, Python notebooks"
+#   description: short paragraph
+#   topics:      list of topics (optional)
+#   url:         link to the course website or repository (optional)
+#
+# Example (remove the leading "# " on each line to activate it):
+#
+# - title: "Systemic Risk and Financial Stability"
+#   status: "Available"
+#   audience: "MSc Finance, PhD"
+#   format: "8 sessions of 3 hours, Python notebooks"
+#   description: "Measurement of systemic risk, contagion and spillovers, replicated from the literature."
+#   topics: ["CoVaR", "SRISK", "Spillover indices"]
+
+[]

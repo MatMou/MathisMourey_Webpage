@@ -1,0 +1,34 @@
+# Teaching positions and courses taught.
+
+- role: "Lecturer Finance & Statistics"
+  period: "2021 to present"
+  institution: "The Hague University of Applied Sciences (THUAS), International Business Department"
+  courses:
+    - names: "Accounting I, Finance I, Statistics I, Business Mathematics, project supervision"
+      level: "1st year, BA International Business"
+    - names: "Accounting II, Finance II, Statistics II, project supervision"
+      level: "2nd year, BA International Business"
+    - names: "Valuation, Data Analytics, Data Visualization, thesis and project supervision"
+      level: "3rd and 4th year, BA International Business"
+    - names: "Business Analytics"
+      level: "Minor, BA International Business"
+    - names: "Financial Modeling"
+      level: "1st year, MA Data-Driven Business"
+
+- role: "Teaching Assistant"
+  period: "2019 to 2021"
+  institution: "University Grenoble Alpes, Grenoble IAE"
+  courses:
+    - names: "International Economics"
+      level: "3rd year, BSc Management"
+    - names: "Marchés Financiers & Gestion des Risques"
+      level: "1st year, MSc Finance"
+    - names: "Database & Programming, Mini-Conferences Series"
+      level: "2nd year, MSc Finance"
+
+- role: "Teaching Assistant"
+  period: "2018 to 2019"
+  institution: "University Grenoble Alpes, Economics Department"
+  courses:
+    - names: "Microéconomie"
+      level: "2nd year, BSc Economics"

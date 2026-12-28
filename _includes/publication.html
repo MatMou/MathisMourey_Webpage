@@ -1,0 +1,18 @@
+{% assign p = include.pub %}
+<li class="pub">
+  <div class="pub-ref">
+    {{ p.authors | replace: "M. Mourey", "<strong>M. Mourey</strong>" }}{% if p.year %} ({{ p.year }}){% endif %}.
+    {% assign last = p.title | slice: -1 %}<span class="pub-title">{{ p.title }}{% unless last == "?" or last == "!" %}.{% endunless %}</span>
+    <em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}.
+  </div>
+  {% if p.doi or p.url or p.pdf or p.code or p.data or p.slides %}
+  <div class="pub-links">
+    {% if p.doi %}<a class="tag" href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+    {% if p.url %}<a class="tag" href="{{ p.url }}">{{ p.url_label | default: "Link" }}</a>{% endif %}
+    {% if p.pdf %}<a class="tag" href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
+    {% if p.code %}<a class="tag tag-accent" href="{% if p.code contains '://' %}{{ p.code }}{% else %}{{ p.code | relative_url }}{% endif %}">Code</a>{% endif %}
+    {% if p.data %}<a class="tag tag-accent" href="{% if p.data contains '://' %}{{ p.data }}{% else %}{{ p.data | relative_url }}{% endif %}">Data</a>{% endif %}
+    {% if p.slides %}<a class="tag" href="{% if p.slides contains '://' %}{{ p.slides }}{% else %}{{ p.slides | relative_url }}{% endif %}">Slides</a>{% endif %}
+  </div>
+  {% endif %}
+</li>

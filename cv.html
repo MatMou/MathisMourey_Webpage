@@ -1,0 +1,101 @@
+---
+layout: default
+title: Curriculum Vitae
+permalink: /cv/
+---
+{% assign cv = site.data.cv %}
+
+<section class="section">
+  <h2>Education</h2>
+  {% for e in cv.education %}
+  <div class="entry">
+    <div class="entry-head">
+      <h3>{{ e.degree }}</h3>
+      <span class="period">{{ e.period }}</span>
+    </div>
+    <p class="entry-inst">{{ e.institution }}</p>
+    {% for n in e.notes %}<p class="entry-desc">{{ n }}</p>{% endfor %}
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <h2>Professional and research experience</h2>
+  {% for job in cv.research_experience %}
+  <div class="entry">
+    <div class="entry-head">
+      <h3>{{ job.role }}</h3>
+      <span class="period">{{ job.period }}</span>
+    </div>
+    {% for a in job.affiliations %}
+      <p class="entry-inst">{{ a.institution }}</p>
+      <p class="entry-desc">{{ a.description }}</p>
+    {% endfor %}
+  </div>
+  {% endfor %}
+  {% for t in site.data.teaching %}
+  <div class="entry">
+    <div class="entry-head">
+      <h3>{{ t.role }}</h3>
+      <span class="period">{{ t.period }}</span>
+    </div>
+    <p class="entry-inst">{{ t.institution }}</p>
+    <p class="entry-desc"><a href="{{ '/teaching/' | relative_url }}">Courses taught</a></p>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <h2>Publications</h2>
+  <p>The full list of publications and working papers is on the <a href="{{ '/research/' | relative_url }}">Research</a> page.</p>
+</section>
+
+<section class="section">
+  <h2>Conferences and presentations</h2>
+  {% for c in cv.conferences %}
+  <div class="entry">
+    <div class="entry-head">
+      <h3>{{ c.event }}</h3>
+      <span class="period">{{ c.date }}</span>
+    </div>
+    {% for it in c.items %}
+      <p class="entry-desc">{{ it | replace: "M. Mourey", "<strong>M. Mourey</strong>" }}</p>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <h2>Reviewing</h2>
+  {% for r in cv.reviewing %}
+  <div class="entry">
+    <div class="entry-head">
+      <h3>{{ r.journal }}</h3>
+      <span class="period">{{ r.period }}</span>
+    </div>
+    <p class="entry-desc">{{ r.description }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <h2>Technical and analytical skills</h2>
+  <div class="skills">
+    <div>
+      <h3>Languages</h3>
+      <table class="courses-table">
+        <tbody>
+        {% for l in cv.languages %}<tr><td>{{ l.name }}</td><td class="muted">{{ l.level }}</td></tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h3>Software</h3>
+      <p class="keywords small">{% for s in cv.software %}<span>{{ s }}</span>{% endfor %}</p>
+      <h3>Projects</h3>
+      {% for p in cv.projects %}
+        <p class="entry-desc"><a href="{{ p.url }}">{{ p.name }}</a>. {{ p.description }}</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>

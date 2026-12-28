@@ -1,0 +1,29 @@
+---
+layout: default
+title: Courses
+permalink: /courses/
+lead: "Courses that can be offered in finance, financial stability, empirical methods and data analysis, with reproducible programming-based material."
+---
+<section class="section">
+  {% if site.data.courses.size > 0 %}
+  <div class="course-list">
+    {% for c in site.data.courses %}
+    <article class="course">
+      <div class="entry-head">
+        <h3>{% if c.url %}<a href="{% if c.url contains '://' %}{{ c.url }}{% else %}{{ c.url | relative_url }}{% endif %}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
+        {% if c.status %}<span class="status">{{ c.status }}</span>{% endif %}
+      </div>
+      {% if c.audience or c.format %}
+      <p class="entry-inst">{{ c.audience }}{% if c.audience and c.format %} &middot; {% endif %}{{ c.format }}</p>
+      {% endif %}
+      {% if c.description %}<p class="entry-desc">{{ c.description }}</p>{% endif %}
+      {% if c.topics %}
+      <p class="keywords small">{% for t in c.topics %}<span>{{ t }}</span>{% endfor %}</p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+    <p class="placeholder">Course descriptions will be posted here.</p>
+  {% endif %}
+</section>

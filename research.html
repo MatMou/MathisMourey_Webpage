@@ -1,0 +1,52 @@
+---
+layout: default
+title: Research
+permalink: /research/
+lead: "Publications, working papers and research positions. Replication code and data are linked next to each paper when available."
+---
+{% assign fin = site.data.publications | where: "area", "finance" %}
+{% assign other = site.data.publications | where: "area", "other" | sort: "year", "last" | reverse %}
+{% assign published = fin | where: "status", "published" | sort: "year", "last" | reverse %}
+{% assign working = fin | where: "status", "working" | sort: "year", "last" | reverse %}
+
+<nav class="subnav" aria-label="Sections">
+  <a href="#finance">Finance</a>
+  <a href="#beyond-finance">Beyond finance</a>
+  <a href="#positions">Research positions</a>
+</nav>
+
+<section class="section" id="finance">
+  <h2>Finance</h2>
+  <h3 class="subhead">Published articles</h3>
+  <ol class="pubs">
+    {% for pub in published %}{% include publication.html pub=pub %}{% endfor %}
+  </ol>
+  <h3 class="subhead">Working papers</h3>
+  <ol class="pubs">
+    {% for pub in working %}{% include publication.html pub=pub %}{% endfor %}
+  </ol>
+</section>
+
+<section class="section" id="beyond-finance">
+  <h2>Beyond finance</h2>
+  <p class="section-intro">Machine learning for time-series prediction and the integration of artificial intelligence in higher education.</p>
+  <ol class="pubs">
+    {% for pub in other %}{% include publication.html pub=pub %}{% endfor %}
+  </ol>
+</section>
+
+<section class="section" id="positions">
+  <h2>Research positions</h2>
+  {% for job in site.data.cv.research_experience %}
+  <div class="entry">
+    <div class="entry-head">
+      <h3>{{ job.role }}</h3>
+      <span class="period">{{ job.period }}</span>
+    </div>
+    {% for a in job.affiliations %}
+      <p class="entry-inst">{{ a.institution }}</p>
+      <p class="entry-desc">{{ a.description }}</p>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>

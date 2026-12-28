@@ -1,0 +1,34 @@
+# Site settings
+title: Mathis Mourey
+tagline: Lecturer and Researcher in Finance
+description: >-
+  Personal academic website of Mathis Mourey, lecturer and researcher in finance.
+  Research on systemic risk, financial stability and cryptocurrency markets,
+  with replication material, teaching resources and courses.
+
+# For a user site served from the repository "MatMou.github.io", keep baseurl empty.
+# If the site lives in another repository (e.g. "website"), set baseurl: "/website".
+url: "https://matmou.github.io"
+baseurl: "/MathisMoureyWebpage"
+
+markdown: kramdown
+permalink: pretty
+
+# Navigation (order of the menu)
+navigation:
+  - title: About
+    url: /
+  - title: Research
+    url: /research/
+  - title: Teaching
+    url: /teaching/
+  - title: Courses
+    url: /courses/
+  - title: CV
+    url: /cv/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

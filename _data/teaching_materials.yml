@@ -1,0 +1,56 @@
+# Teaching materials, shown on the Teaching page.
+#
+# Fields:
+#   course:      name of the class
+#   category:    "programme" (course in a degree programme) or "extra" (extra-curricular)
+#   level:       programme and year
+#   description: one or two sentences (optional)
+#   url:         course website or repository; the course title becomes a link (optional)
+#   items:       list of materials, each with "label" and "url"
+#                (url can be an external link or a file in /files/teaching/)
+#
+# While "items" is empty, the card shows "Materials forthcoming".
+# Example of items:
+#   items:
+#     - label: "Syllabus"
+#       url: "/files/teaching/valuation-syllabus.pdf"
+#     - label: "Notebooks"
+#       url: "https://github.com/MatMou/valuation"
+
+# Courses in degree programmes ------------------------------------------------
+
+- course: "Valuation"
+  category: programme
+  level: "BA International Business, Finance specialisation"
+  items: []
+
+- course: "Financial Modeling"
+  category: programme
+  level: "MA Data-Driven Business"
+  items: []
+
+- course: "Business Analytics"
+  category: programme
+  level: "BA International Business, Minor"
+  items: []
+
+# Extra-curricular courses ----------------------------------------------------
+
+- course: "Event Studies in Finance and Economics"
+  category: extra
+  # url: "https://matmou.github.io/Event_Studies/"
+  items: []
+
+- course: "Financial Crises"
+  category: extra
+  # url: "https://matmou.github.io/Financial_Crises/"
+  items: []
+
+- course: "Investment Strategies"
+  category: extra
+  url: "https://matmou.github.io/Investment-Strategies/"
+  items: []
+
+- course: "Empirical Methods"
+  category: extra
+  items: []

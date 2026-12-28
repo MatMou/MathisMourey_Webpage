@@ -1,0 +1,107 @@
+# Content of the CV page and of the research experience section.
+
+research_experience:
+  - role: "Associate Researcher"
+    period: "2023 to present"
+    affiliations:
+      - institution: "CERAG, University Grenoble Alpes"
+        description: "Research on systemic risk in financial systems and the econometrics of blockchain-based assets."
+  - role: "Senior Researcher in Finance"
+    period: "2021 to present"
+    affiliations:
+      - institution: "THUAS, New Finance Research Group"
+        description: "Research on contagion effects in the cryptocurrency markets and the valuation of digital assets."
+      - institution: "THUAS, Data Science Research Group, UNESCO Chair: AI & Data Science for Society"
+        description: "Research on the application of machine learning methods to time-series prediction."
+  - role: "Research Intern"
+    period: "2017"
+    affiliations:
+      - institution: "CERAG, University Grenoble Alpes"
+        description: "Assistance to researchers at CERAG. Personal research on the risk premium puzzle in France explained by behavioral finance models."
+
+education:
+  - degree: "Teaching Qualification: Assessment and Examination in Higher Education & Didactic Skills (BKE & BDB)"
+    period: "2023"
+    institution: "The Hague University of Applied Sciences"
+  - degree: "Qualification for Maître de Conférences"
+    period: "2023"
+    institution: "FNEGE, France"
+  - degree: "Ph.D. Finance"
+    period: "2018 to 2021"
+    institution: "University Grenoble Alpes (UGA), Center for Applied Research in Management (CERAG)"
+    notes:
+      - "Thesis: Three essays on the nature of systemic risk"
+      - "Supervised by Prof. Philippe Madiès & Prof. Ollivier Taramasco"
+      - "Best Thesis Award, EDSG 2021"
+  - degree: "MSc Finance"
+    period: "2016 to 2018"
+    institution: "UGA, Grenoble Graduate School of Management (IAE)"
+    notes:
+      - "Valedictorian"
+  - degree: "BA Economics"
+    period: "2013 to 2016"
+    institution: "UGA, Economics Department & NTNU, Economics Department"
+
+conferences:
+  - event: "Keynote: Beyond Cash, Code, and Monetary Power"
+    date: "2026"
+    items:
+      - "Conference on the financial stability implications of recent developments of the cryptocurrency market. Keynote on the value of Bitcoin."
+  - event: "International Finance and Banking Society (IFABS) Oxford Conference"
+    date: "2025"
+    items:
+      - "M. Mourey, M. Shahrour & F. Soiman. <em>Cross Weekend Effect: Predicting Monday stock returns with weekend cryptocurrency returns.</em>"
+  - event: "39<sup>th</sup> International Conference of AFFI"
+    date: "June 2023"
+    items:
+      - "M. Mourey (2021). <em>On the correlation of Systemic Dimensions.</em>"
+      - "F. Soiman, M. Mourey, S. Jimenez & J.-G. Dumas (2023). <em>The forking effect.</em>"
+  - event: "14<sup>th</sup> International Risk Management Conference (IRMC)"
+    date: "October 2021"
+    items:
+      - "P. Madiès, M. Mourey & O. Taramasco (2021). <em>Which systemic risks affect which financial institutions at what stage of the crisis? A European and US Study.</em>"
+      - "M. Mourey (2021). <em>On the correlations of Systemic Dimensions.</em>"
+  - event: "International Finance and Banking Society (IFABS) Oxford Conference"
+    date: "September 2021"
+    items:
+      - "M. Mourey (2021). <em>Systemic Events.</em>"
+  - event: "World Finance Conference"
+    date: "August 2021"
+    items:
+      - "M. Mourey (2021). <em>On the correlations of Systemic Dimensions.</em>"
+      - "F. Soiman, M. Mourey, S. Jimenez & J.-G. Dumas (2021). <em>The forking effect.</em>"
+  - event: "37<sup>th</sup> International Conference of AFFI"
+    date: "May 2021"
+    items:
+      - "P. Madiès, M. Mourey & O. Taramasco (2021). <em>Which systemic risks affect which financial institutions at what stage of the crisis? A European and US Study.</em>"
+  - event: "Presentation of doctoral work in Norway"
+    date: "February 2020"
+    items:
+      - "BI Norwegian Business School (Oslo): presentation to Knut A. Mork, Espen Henriksen, Plamen Ninov and Gisle Natvik."
+      - "Norges Bank (Oslo): presentation to Kasper Roszbach, Jin Cao and Ragnar Juelsrud."
+      - "NTNU Business School (Trondheim): presentation to the Finance Department, Snorre Lindset and Florentina Paraschiv."
+
+reviewing:
+  - journal: "Applied Economics"
+    period: "2026"
+    description: "Empirical studies in finance, specifically on the cryptocurrency market."
+  - journal: "Cogent Economics & Finance"
+    period: "2025"
+    description: "Empirical studies in finance, specifically on the cryptocurrency market."
+
+languages:
+  - name: "French"
+    level: "Native"
+  - name: "English"
+    level: "C1"
+  - name: "Dutch"
+    level: "A2"
+  - name: "Greek"
+    level: "A1"
+
+software: ["Python", "R", "Power BI", "LaTeX", "Matlab", "SQL", "Stata", "SPSS", "JASP"]
+
+projects:
+  - name: "DeFiX"
+    description: "Web-scraping program that gathers blockchain data, used to build DeFiX, a financial index of DeFi tokens."
+    url: "https://hpac.imag.fr/cryptotracker/dashboards/defix.html"
