@@ -9,7 +9,7 @@ description: >-
 # For a user site served from the repository "MatMou.github.io", keep baseurl empty.
 # If the site lives in another repository (e.g. "website"), set baseurl: "/website".
 url: "https://matmou.github.io"
-baseurl: "/MathisMoureyWebpage"
+baseurl: "/MathisMourey_Webpage"
 
 markdown: kramdown
 permalink: pretty
